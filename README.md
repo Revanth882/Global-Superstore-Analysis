@@ -130,6 +130,16 @@ The Power BI report contains three pages:
 - Sales Analysis
 - Product & Customer Insights
 
+## Dashboard Screenshots
+
+### 1. Executive Overview
+![Executive Overview](Screenshots/Executive-Overview.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Screenshots/Sales-Analysis.png)
+
+### 3. Product & Customer Insights
+![Product & Customer Insights](Screenshots/Product-Customer-Insights.png)
 The report uses KPI cards, charts, slicers and interactive visuals to explore the business data.
 
 ## Key Findings
